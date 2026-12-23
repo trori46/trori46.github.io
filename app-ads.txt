@@ -374,3 +374,7 @@ zmaticoo.com,5135063,RESELLER
 zmaticoo.com,5135224,RESELLER
 zmaticoo.com,5135302,RESELLER
 zoomd.com,88478941,RESELLER
+
+# === PubMatic (Google Open Bidding) ===
+# Approved by PubMatic for Doc.Scanner (App Store ID 1503886292), 2026-12-23
+pubmatic.com, 159856, DIRECT, 5d62403b186f2ace
